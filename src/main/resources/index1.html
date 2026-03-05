@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <style>
+        body{
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        .box{
+            width: 350px;
+            background-color: white;
+            padding: 20px;
+            margin: 100px auto;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1 align="center">Registration Form</h1>
+
+    <form>
+
+        <h3>Full Name</h3>
+        <input type="text">
+
+        <h3>Email</h3>
+        <input type="email">
+
+        <h3>Password</h3>
+        <input type="password">
+
+        <h3>Gender</h3>
+        <input type="radio" name="g"> Male
+        <input type="radio" name="g"> Female
+
+        <h3>Course</h3>
+        <select>
+            <option>BCA</option>
+            <option>BSc</option>
+            <option>BCom</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</div>
+
+</body>
+</html>
